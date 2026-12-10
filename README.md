@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rahmat Ullah 👋</h1>
+<h1 align="center">Hi, I'm Rahmat Ullah Anik 👋</h1>
 <h3 align="center">Full-Stack Developer · AI Automation Engineer · Tech Lead</h3>
 
 <p align="center">
@@ -68,13 +68,6 @@ businesses already use — CRMs, funnels, no-code databases, payment gateways an
 Small, focused, tested open-source tools from real client work — WordPress/WooCommerce plugins, CRM API
 clients, automation CLIs, LLM utilities and Chrome extensions. Browse them in
 [**Repositories**](https://github.com/rahmatanik?tab=repositories).
-
-## GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahmatanik&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahmatanik&layout=compact&hide_border=true" alt="Top languages">
-</p>
 
 ## Let's work together
 
