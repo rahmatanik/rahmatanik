@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://rahmatanik.com"><img src="https://img.shields.io/badge/Website-rahmatanik.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.fiverr.com/raahmat"><img src="https://img.shields.io/badge/Hire%20me-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+  <a href="https://github.com/rahmatanik/rahmatanik/raw/HEAD/Rahmat-Anik-Resume.pdf"><img src="https://img.shields.io/badge/Download-Resume-045C3C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume (PDF)"></a>
   <a href="https://x.com/rahmatanik"><img src="https://img.shields.io/badge/@rahmatanik-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
