@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://rahmatanik.com"><img src="https://img.shields.io/badge/Website-rahmatanik.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.fiverr.com/Raahmat"><img src="https://img.shields.io/badge/Hire%20me-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+  <a href="https://www.fiverr.com/raahmat"><img src="https://img.shields.io/badge/Hire%20me-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
   <a href="https://x.com/rahmatanik"><img src="https://img.shields.io/badge/@rahmatanik-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
@@ -71,5 +71,5 @@ clients, automation CLIs, LLM utilities and Chrome extensions. Browse them in
 
 ## Let's work together
 
-Need a plugin, an integration or an automation? Reach me on [Fiverr](https://www.fiverr.com/Raahmat) or
+Need a plugin, an integration or an automation? Reach me on [Fiverr](https://www.fiverr.com/raahmat) or
 through [rahmatanik.com](https://rahmatanik.com).
